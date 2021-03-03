@@ -11,3 +11,28 @@ Get Games List
 
 Get User List
 {User List}
+
+Create Game
+*Game Name
+{Game ID}
+
+Join Game
+*Game ID
+
+Get Seats
+{Available Seats}
+
+Take Seat
+*Seat Number
+
+Send Chat Message
+*Message
+
+Set Ready Status
+*Status
+
+Create Bid
+*Tricks
+*Shoot Number
+*Trump
+
