@@ -7,10 +7,10 @@ Log in
 *Password Hash
 
 Get Games List
-{Game List}
+{Game ID, Game Name, Number of Players}
 
 Get User List
-{User List}
+{Username}
 
 Create Game
 *Game Name
@@ -20,7 +20,7 @@ Join Game
 *Game ID
 
 Get Seats
-{Available Seats}
+{Seat, Ready Status, Username}
 
 Take Seat
 *Seat Number
