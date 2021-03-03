@@ -36,3 +36,19 @@ Create Bid
 *Shoot Number
 *Trump
 
+Play Card
+*Rank
+*Suit
+
+Transfer Card
+*Seat
+*Rank
+*Suit
+
+Throw Away Card
+*Rank
+*Suit
+
+Leave Game
+
+Log Out
