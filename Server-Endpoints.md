@@ -1,10 +1,12 @@
 Create User
-*User
-*Password Hash
+| Field | Direction |
+|-------|-----------|
+| User  | In |
+| Password  Hash | In |
 
 Log in
-*User
-*Password Hash
+* User
+* Password Hash
 
 Get Games List
 {Game ID, Game Name, Number of Players}
