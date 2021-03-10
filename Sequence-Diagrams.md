@@ -76,3 +76,29 @@ Server -> Player 1: Update Throwaways (Seat, Finished, Rank, Suit)
 end
 end
 ```
+
+Game Play
+```
+title Game Play
+
+
+note over Server, Player N: Do Game Setup Procedure
+loop while score < threshold
+  note over Server, Player N: Do Bidding Procedure
+  loop for number of cards in hand
+    loop for number of players
+      Server->Player N: Update Card Request (Seat)
+      opt no activity
+        Server -> Player N: Update Timeout (Seconds Remaining)
+      end
+      Player N->Server: Update Played Cards (Seat, Rank, Suit, Winning)
+    end
+    Server -> Player N: Update Tricks (Team 1, Team 2)
+  end
+  
+  Server -> Player N: Update Scores (Team 1, Team 2)
+end
+
+Server -> Player N: End Game (Winning Team)
+Player N -> Server: Leave Game
+```
