@@ -14,9 +14,11 @@ Get Games List
 Get User List
 {Username}
 
-Create Game
-*Game Name
-{Game ID}
+## Create Game
+| Field     | Direction |
+|-----------|-----------|
+| Number of Players  | In        |
+| Game ID  | Out |
 
 Join Game
 *Game ID
