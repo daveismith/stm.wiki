@@ -8,7 +8,7 @@ Player 1 -> Server: Create Game (Game Name, Game Settings)
 Server -> Player 1: Game Created { Game Id }
 
 loop N = 1, all additional players
-    Player N->Server: Join Game (Game Id, Name)
+    Player N->Server: Join Game (Game Id, Username)
     Server -> Player N: OK
     Player N -> Server: Get Seats
     Server -> Player N: {Seat #, Status, Username}
